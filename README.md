@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi there, I'm Tasos 👋
+IT Engineer | Full Stack WordPress Developer | ICT Consultant
+📍 Greece
 
-<!--
-**Lamprian/Lamprian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I specialize in developing custom web applications, WordPress plugins, digital examination platforms and IT infrastructure solutions, combining software development with systems engineering and technology consulting.
+About Me
+- 💻 IT Engineering & Software Development
+- 🌐 Full Stack Web Development
+- 🧩 Custom WordPress Plugin Development
+- 🛒 WooCommerce Development
+- 🖥️ Systems & Network Administration
+- 🔐 Website Security & Performance
+- 🎓 Educational & Certification Platforms
+- 🤖 Automation & AI Integration
+- 📊 ICT Consulting & Digital Solutions
